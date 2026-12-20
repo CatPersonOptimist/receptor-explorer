@@ -65,23 +65,37 @@ npm run reconcile
 
 ## デプロイ
 
-### GitHub Pages（推奨・設定済み）
-
-`.github/workflows/deploy.yml` が入っている。リポジトリの **Settings → Pages → Source** を
-**GitHub Actions** に設定し、`main` に push すれば
-`https://<ユーザー名>.github.io/receptor-explorer/` で公開される。
-
-サブパス配信のため、ワークフローはビルド時に `BASE_PATH` を渡している。
-独自ドメインやルート配信にする場合は `BASE_PATH` を外す。
-
 ### Vercel
 
-リポジトリを Import すれば Vite として自動検出される（Build: `vite build` / Output: `dist`）。
-ルート配信なので `BASE_PATH` の設定は不要。
+1. [vercel.com](https://vercel.com) にログインし、**Add New… → Project** からこのリポジトリを Import する。
+2. 設定はそのままでよい。Vercel が Vite を自動検出する。
+   - Framework Preset: `Vite`
+   - Build Command: `vite build`
+   - Output Directory: `dist`
+   - Install Command: `npm install`
+3. **Deploy** を押すと数十秒で `https://<プロジェクト名>.vercel.app` が発行される。
 
-いずれの場合も、公開 URL を変えたら `index.html` の `og:url` と `og:image` を書き換えること。
+以後は `main` に push するたびに自動で再デプロイされる。
+プルリクエストにはプレビュー URL が付くので、マージ前に実際の画面を確認できる。
 
----
+非商用・個人利用であれば無料の Hobby プランで足りる。
+
+**公開 URL が決まったら `index.html` の 2 行を書き換えること。**
+SNS に貼ったときのカード表示（OGP）に使われる。
+
+```html
+<meta property="og:url" content="https://receptor-explorer.vercel.app/" />
+<meta property="og:image" content="https://receptor-explorer.vercel.app/og.png" />
+```
+
+既定では Vercel のプロジェクト名が `receptor-explorer` である前提の URL を入れてある。
+独自ドメインを設定した場合もここを合わせる。
+
+### そのほかの静的ホスティング
+
+`npm run build` が吐く `dist/` をそのまま置けばよい。サーバー側の処理は一切不要。
+ルート以外のパス（`https://example.com/tools/receptor/` など）で配信する場合のみ、
+`vite.config.js` に `base` の指定が要る。
 
 ## データの構造
 

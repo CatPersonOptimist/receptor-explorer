@@ -116,7 +116,9 @@ for (const id of refIds) {
   if (r.pmid == null && !r.url && !r.unverified) {
     warn(`出典 ${id}: pmid も url もありません。unverified: true を付けるか、出典を確認してください`);
   }
-  if (!usedRefs.has(id) && !["iuphar", "chembl", "tif"].includes(id)) {
+  // 照合・横断参照に使うデータセット全体の出典（個別の結合から参照しない）
+  const DATASET_REFS = ["iuphar", "chembl", "tif", "drugmatrix", "sutherland2023"];
+  if (!usedRefs.has(id) && !DATASET_REFS.includes(id)) {
     warn(`出典 ${id}: どこからも参照されていません`);
   }
 }

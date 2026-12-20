@@ -69,7 +69,7 @@ export const DRUGS = [
 
   D("Olanzapine", "オランザピン", "sga", [
     ["5-HT2A", 4.0, "antagonist"], ["M1", 4.7, "antagonist", "chembl2026", "olz-m1"],
-    ["H1", 7.0, "antagonist"], ["5-HT6", 10, "antagonist"], ["M3", 13, "antagonist"],
+    ["H1", 7.0, "antagonist"], ["5-HT6", 10, "antagonist"], ["M3", 13, "antagonist", null, "olz-m3"],
     ["M4", 13, "antagonist"], ["M2", 18, "antagonist"], ["D2", 20, "antagonist"],
     ["5-HT2C", 23, "antagonist"], ["D1", 31, "antagonist"], ["D3", 50, "antagonist"],
     ["alpha1", 54, "antagonist"],
@@ -79,7 +79,7 @@ export const DRUGS = [
   D("Quetiapine", "クエチアピン", "sga", [
     ["H1", 11, "antagonist"], ["alpha1", 15, "antagonist"], ["5-HT2A", 38, "antagonist"],
     ["M1", 120, "antagonist"], ["D2", 245, "antagonist"], ["5-HT1A", 300, "partial"],
-    ["5-HT7", 307, "antagonist"], ["alpha2C", 617, "antagonist"], ["D1", 1200, "antagonist"],
+    ["5-HT7", 307, "antagonist"], ["alpha2C", 617, "antagonist", null, "dm-ki"], ["D1", 1200, "antagonist"],
     ["5-HT2C", 1500, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL716", ref: "pdsp",
        metabolite: {
@@ -217,8 +217,8 @@ export const DRUGS = [
   ], { jpApproved: true, chembl: "CHEMBL6948", ref: "pdsp",
        note: { ja: "H1 親和性が突出して高く、低用量ほど鎮静が強い。食欲亢進・体重増加が多い。", en: "H1 affinity is far above the rest; sedation is strongest at low dose. Appetite gain and weight increase are common." } }),
   D("Trazodone", "トラゾドン", "ad-other", [
-    ["5-HT2A", 36, "antagonist"], ["alpha1", 42, "antagonist"], ["SERT", 160, "inhibitor"],
-    ["H1", 220, "antagonist"], ["5-HT2C", 224, "antagonist"],
+    ["5-HT2A", 36, "antagonist", null, "dm-ki"], ["alpha1", 42, "antagonist"], ["SERT", 160, "inhibitor"],
+    ["H1", 220, "antagonist", null, "dm-ki"], ["5-HT2C", 224, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL621", ref: "pdsp",
        note: { ja: "低用量では 5-HT2A・α1 遮断が主で睡眠薬的に用いられる。持続勃起症は稀だが重要。", en: "At low dose mainly 5-HT2A/α1 blockade, used as a hypnotic. Priapism is rare but important." } }),
   D("Vortioxetine", "ボルチオキセチン", "ad-other", [
@@ -236,8 +236,8 @@ export const DRUGS = [
 
   // ===== 抗うつ薬（三環系・四環系） =====
   D("Amitriptyline", "アミトリプチリン", "tca", [
-    ["H1", 1.1, "antagonist"], ["SERT", 4.3, "inhibitor"], ["M1", 18, "antagonist"],
-    ["5-HT2A", 25, "antagonist"], ["alpha1", 27, "antagonist"], ["NET", 35, "inhibitor"],
+    ["H1", 1.1, "antagonist"], ["SERT", 4.3, "inhibitor"], ["M1", 18, "antagonist", null, "dm-ki"],
+    ["5-HT2A", 25, "antagonist", null, "dm-ki"], ["alpha1", 27, "antagonist"], ["NET", 35, "inhibitor", null, "dm-ki"],
   ], { jpApproved: true, chembl: "CHEMBL629", ref: "tatsumi1997",
        note: { ja: "小児の夜尿症にも用いられる。過量時の心毒性に注意。", en: "Also used for paediatric enuresis; cardiotoxic in overdose." } }),
   D("Nortriptyline", "ノルトリプチリン", "tca", [
@@ -254,7 +254,7 @@ export const DRUGS = [
   ], { jpApproved: true, chembl: "CHEMBL11", ref: "tatsumi1997" }),
   D("Mianserin", "ミアンセリン", "tca", [
     ["H1", 0.3, "antagonist"], ["5-HT2A", 1.6, "antagonist"], ["5-HT2C", 3.0, "antagonist"],
-    ["5-HT3", 5.0, "antagonist"], ["alpha1", 34, "antagonist"], ["alpha2A", 70, "antagonist"],
+    ["5-HT3", 5.0, "antagonist"], ["alpha1", 34, "antagonist"], ["alpha2A", 70, "antagonist", null, "dm-ki"],
   ], { jpApproved: true, chembl: "CHEMBL6437", ref: "pdsp" }),
 
   // ===== ADHD 治療薬・関連薬 =====
@@ -274,8 +274,8 @@ export const DRUGS = [
   ], { jpApproved: true, chembl: "CHEMBL1114", ref: "uhlen1994",
        note: { ja: "α2A 選択性が高く、クロニジンより鎮静が少ない。日本では小児・成人の ADHD に適応。", en: "α2A-selective, less sedating than clonidine. Approved in Japan for paediatric and adult ADHD." } }),
   D("Clonidine", "クロニジン", "adhd", [
-    ["alpha2A", 3.0, "agonist", null, "clon-a2a"], ["alpha2C", 8.0, "agonist"],
-    ["alpha2B", 11, "agonist"],
+    ["alpha2A", 3.0, "partial", null, "clon-a2a"], ["alpha2C", 8.0, "partial"],
+    ["alpha2B", 11, "partial"],
     ["alpha1", 316, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL134", ref: "uhlen1994",
        note: { ja: "日本では高血圧の適応のみ（ADHD・PTSD への使用は適応外）。", en: "In Japan approved for hypertension only; ADHD/PTSD use is off-label." } }),
@@ -289,7 +289,7 @@ export const DRUGS = [
   ], { jpApproved: true, chembl: "CHEMBL27", ref: "baker2005",
        note: { ja: "身体症状優位の不安・アカシジア・振戦に用いられる。記憶再固定への影響が研究されてきたが、PTSD 予防効果は確立していない。喘息では禁忌。", en: "Used for somatic anxiety, akathisia and tremor. Studied for memory reconsolidation, but PTSD prevention is not established. Contraindicated in asthma." } }),
   D("Hydroxyzine", "ヒドロキシジン", "anxiolytic", [
-    ["H1", 2.0, "antagonist"], ["5-HT2A", 350, "antagonist"],
+    ["H1", 2.0, "antagonist"], ["5-HT2A", 350, "antagonist", null, "dm-ki"],
   ], { jpApproved: true, chembl: "CHEMBL896", ref: "pdsp",
        note: { ja: "依存性のない抗不安薬として用いられる。抗コリン作用と QT 延長に注意。", en: "Used as a non-dependence-forming anxiolytic; note anticholinergic effects and QT prolongation." } }),
   D("Buspirone", "ブスピロン", "anxiolytic", [
@@ -342,4 +342,4 @@ export const DRUG_BY_NAME = Object.fromEntries(DRUGS.map((d) => [d.name, d]));
 export const CLASS_BY_ID = Object.fromEntries(CLASSES.map((c) => [c.id, c]));
 
 /** データセットのバージョン。配布データを更新したら必ず上げる。 */
-export const DATA_VERSION = 4;
+export const DATA_VERSION = 5;

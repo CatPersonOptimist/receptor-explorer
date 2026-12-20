@@ -19,6 +19,21 @@ export const REFERENCES = {
     detail: "EMBL-EBI ChEMBL（Ki の照合に使用）",
     url: "https://www.ebi.ac.uk/chembl/",
   },
+  sutherland2023: {
+    label: "Sutherland JJ, et al. Nat Commun 2023",
+    detail:
+      "Novartis の二次薬理データベース（SPD）。1,958 薬剤 × 200 アッセイを統一条件で測定。" +
+      "公開データベースは活性を強めに報告する偏りがあると報告している",
+    pmid: 37468498,
+    url: "https://doi.org/10.1038/s41467-023-40064-9",
+  },
+  drugmatrix: {
+    label: "DrugMatrix（受託スクリーニングパネル）",
+    detail:
+      "ChEMBL 収載の受託パネル（CHEMBL1909046）。1 ペアにつき単回測定で、同じ測定から" +
+      "IC50 と Cheng–Prusoff 変換による Ki の両方が登録される。両者は独立した測定ではない",
+    url: "https://www.ebi.ac.uk/chembl/",
+  },
   chembl2026: {
     label: "ChEMBL（本データで直接照合した値）",
     detail: "ヒトクローン受容体・トランスポーターでの結合アッセイ値を参照し、従来広く引用されてきた値を修正した項目",
@@ -164,6 +179,14 @@ export const REFERENCES = {
 
 /** 個々の結合値に付す注記 */
 export const BIND_NOTES = {
+  "dm-ki": {
+    ja: "ChEMBL 側の低い値は受託パネル DrugMatrix の Ki だが、これは同じ単回測定から Cheng–Prusoff 変換で導いたもので、独立した測定ではない。同じパネルが報告する実測 IC50、および Novartis の二次薬理データベース（SPD, Sutherland 2023）の値は、いずれも本データとおおむね一致する。変換後の Ki だけが外れている。",
+    en: "The lower ChEMBL figure is the DrugMatrix panel's Ki, derived by Cheng–Prusoff transform from the same single measurement rather than measured independently. The panel's own measured IC50, and the Novartis Secondary Pharmacology Database (Sutherland 2023), both agree broadly with the value used here; only the transformed Ki is the outlier.",
+  },
+  "olz-m3": {
+    ja: "ヒト M3 での独立した推定は、受託パネルの Ki 83 nM・実測 IC50 392 nM、SPD の 370 nM と、いずれも本データの 13 nM より弱い。他のムスカリン受容体と異なり、M3 については本データが強すぎる可能性がある。",
+    en: "Independent estimates at human M3 — the panel's Ki of 83 nM and measured IC50 of 392 nM, and 370 nM in the SPD — are all weaker than the 13 nM used here. Unlike the other muscarinic subtypes, the value here may be too potent for M3.",
+  },
   "asen-5ht2a": {
     ja: "ChEMBL には 397 nM（2001 年の医薬品化学論文 1 件）が登録されているが、アセナピンの 5-HT2A 親和性をサブナノモル濃度と報告する原著（Shahid 2009）と 4 桁食い違う。別化合物の値の取り違えとみられるため採用しない。",
     en: "ChEMBL lists 397 nM from a single 2001 med-chem paper, four orders of magnitude from the originator report of sub-nanomolar 5-HT2A affinity (Shahid 2009). Treated as a mis-mapped entry and not adopted.",
@@ -173,20 +196,20 @@ export const BIND_NOTES = {
     en: "ChEMBL's 9.5 nM (5-HT1A) and 26 nM (5-HT7) recur across five 2017–2021 med-chem papers that use brexpiprazole as a reference compound — pseudo-replication of one determination rather than independent confirmation. The originator's characterisation (Maeda 2014) is used instead.",
   },
   "ari-5ht2c": {
-    ja: "ヒト 5-HT2C での独立した測定は 18〜250 nM に広がり（中央値約 95 nM、10 件）、本データの 15 nM はその最も強い端にある。5-HT2C 遮断と食欲・体重への影響を論じる際は、この幅を見込むこと。",
-    en: "Independent determinations at human 5-HT2C span 18–250 nM (median ≈ 95 nM, n = 10); the 15 nM here sits at the most potent edge. Allow for that spread when relating 5-HT2C blockade to appetite and weight.",
+    ja: "ヒト 5-HT2C での独立した測定は 18〜250 nM に広がり（中央値約 95 nM、10 件）、本データの 15 nM はその最も強い端にある。SPD の結合値 1,110 nM、機能アッセイの IC50 1,380 nM はさらに弱い。5-HT2C 遮断と食欲・体重への影響を論じる際は、この幅を見込むこと。",
+    en: "Independent determinations at human 5-HT2C span 18–250 nM (median ≈ 95 nM, n = 10); the 15 nM here sits at the most potent edge. The SPD binding value of 1,110 nM and a functional IC50 of 1,380 nM are weaker still. Allow for that spread when relating 5-HT2C blockade to appetite and weight.",
   },
   "flx-net": {
     ja: "ヒト NET での独立した測定 6 件（440〜2,000 nM）の中央値を採った。広く引用される 240 nM より弱い。いずれの値でも SERT（Ki ≒ 1 nM）との差は 2〜3 桁あり、臨床用量でノルアドレナリン再取り込み阻害は期待できないという結論は変わらないが、SERT との選択性は従来の値が示すよりさらに大きい。",
     en: "Median of six independent human-NET determinations (440–2,000 nM), weaker than the widely quoted 240 nM. Either value leaves a 2–3 order-of-magnitude margin over SERT (Ki ≈ 1 nM), so the conclusion of negligible noradrenergic action at clinical doses is unchanged — but the selectivity for SERT is even greater than the older figure implies.",
   },
   "clon-a2a": {
-    ja: "クロニジンは部分作動薬のため、Ki は受容体と G 蛋白の共役状態と放射性リガンドの性質に依存する。ヒト組換え α2A での報告は 3.8〜28 nM に二峰性に分かれ、受託パネルでは 105 nM、別の報告では 853 nM となる。ここに採った低い値は高親和性状態に対応し、臨床用量での血中濃度（約 4〜8 nM）と整合する。出典自体が未確認である点にも注意。",
-    en: "Clonidine is a partial agonist, so its Ki depends on receptor–G-protein coupling state and on the radioligand. Human recombinant α2A reports fall into two groups (3.8–28 nM), with 105 nM from a commercial panel and 853 nM in one paper. The low value used here corresponds to the high-affinity state and is consistent with therapeutic plasma concentrations (≈ 4–8 nM). Note that the source itself is unverified.",
+    ja: "部分作動薬のため、Ki は受容体と G 蛋白の共役状態と放射性リガンドの性質に依存する。ヒト組換え α2A の結合値は 3.8〜28 nM と 105〜853 nM に分かれるが、機能アッセイの EC50 は 8.1〜30 nM に収まり、内活性は 53〜90%（作動薬として部分的）と報告されている。ここに採った 3 nM は高親和性状態に対応する最も強い端で、機能的な実効濃度は 10 nM 前後とみるのが妥当。出典自体が未確認である点にも注意。",
+    en: "As a partial agonist, its Ki depends on receptor–G-protein coupling state and on the radioligand. Human recombinant α2A binding values split into 3.8–28 nM and 105–853 nM, but functional EC50 values cluster at 8.1–30 nM with reported intrinsic activity of 53–90% (i.e. partial). The 3 nM used here is the most potent edge, corresponding to the high-affinity state; around 10 nM is the better estimate of functional potency. Note that the source itself is unverified.",
   },
   "cloz-a2c": {
-    ja: "ヒト α2C での独立した測定 2 件は 1.1〜2.9 nM で、本データの 90 nM より 30〜80 倍強い。クロザピンの α2C 遮断を他剤との差として論じる場合、この食い違いが結論を左右しうる。",
-    en: "Two independent human α2C determinations give 1.1–2.9 nM, 30–80× more potent than the 90 nM here. The discrepancy can decide the argument when clozapine's α2C blockade is treated as a point of difference from other agents.",
+    ja: "ヒト α2C での独立した推定はいずれも本データの 90 nM より強い（文献 Ki 2.9 nM、受託パネル Ki 1.1 nM・実測 IC50 7.9 nM、SPD 20.2 nM）。変換前の値でも 1 桁以上の差があり、受託パネル由来の見かけ上の差では説明できない。クロザピンの α2C 遮断を他剤との差として論じる場合、この食い違いが結論を左右しうる。",
+    en: "Every independent estimate at human α2C is more potent than the 90 nM used here (literature Ki 2.9 nM; panel Ki 1.1 nM and measured IC50 7.9 nM; SPD 20.2 nM). The gap exceeds an order of magnitude even before any Cheng–Prusoff transform, so it is not an artefact of the panel. The discrepancy can decide the argument when clozapine's α2C blockade is treated as a point of difference from other agents.",
   },
   "olz-m1": {
     ja: "ヒトクローン M1 での独立した測定 3 件（2.1〜10 nM）の中央値を採った。従来この種の表で引用されてきた 26 nM より 5 倍以上強く、オランザピンの抗コリン性負荷は従来の値が示すより大きい。M1 はオランザピンにとって 5-HT2A と並ぶ最高親和性の標的となる。",

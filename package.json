@@ -1,13 +1,14 @@
 {
   "name": "receptor-profile-explorer",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
-  "description": "向精神薬の受容体プロファイル・エクスプローラー（静的サイト）",
+  "description": "向精神薬の受容体・トランスポーター結合プロファイルを可視化する参照ツール",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "check": "node scripts/validate-data.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
@@ -18,5 +19,6 @@
     "@vitejs/plugin-react": "^4.3.4",
     "tailwindcss": "^4.1.7",
     "vite": "^6.3.5"
-  }
+  },
+  "license": "MIT"
 }

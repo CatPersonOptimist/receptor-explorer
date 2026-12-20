@@ -322,6 +322,16 @@
    "delta": 0.04,
    "flagged": false
   },
+  "Olanzapine|M1": {
+   "median": 4.7,
+   "min": 2.1,
+   "max": 10,
+   "n": 3,
+   "docs": 3,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
   "Olanzapine|H1": {
    "median": 3.15,
    "min": 1.2,
@@ -350,16 +360,6 @@
    "docs": 1,
    "panelOnly": true,
    "delta": -0.81,
-   "flagged": true
-  },
-  "Olanzapine|M1": {
-   "median": 4.7,
-   "min": 2.1,
-   "max": 10,
-   "n": 3,
-   "docs": 3,
-   "panelOnly": false,
-   "delta": 0.74,
    "flagged": true
   },
   "Olanzapine|M4": {
@@ -1009,8 +1009,8 @@
    "n": 6,
    "docs": 6,
    "panelOnly": false,
-   "delta": -0.79,
-   "flagged": true
+   "delta": 0,
+   "flagged": false
   },
   "Citalopram|SERT": {
    "median": 4.38,

@@ -68,10 +68,11 @@ export const DRUGS = [
        note: { ja: "リスペリドンの主要活性代謝物（9-ヒドロキシリスペリドン）。", en: "Active metabolite of risperidone (9-hydroxyrisperidone)." } }),
 
   D("Olanzapine", "オランザピン", "sga", [
-    ["5-HT2A", 4.0, "antagonist"], ["H1", 7.0, "antagonist"], ["5-HT6", 10, "antagonist"],
-    ["M3", 13, "antagonist"], ["M1", 26, "antagonist", null, "olz-m1"], ["M2", 18, "antagonist"],
-    ["M4", 13, "antagonist"], ["D2", 20, "antagonist"], ["5-HT2C", 23, "antagonist"],
-    ["D1", 31, "antagonist"], ["D3", 50, "antagonist"], ["alpha1", 54, "antagonist"],
+    ["5-HT2A", 4.0, "antagonist"], ["M1", 4.7, "antagonist", "chembl2026", "olz-m1"],
+    ["H1", 7.0, "antagonist"], ["5-HT6", 10, "antagonist"], ["M3", 13, "antagonist"],
+    ["M4", 13, "antagonist"], ["M2", 18, "antagonist"], ["D2", 20, "antagonist"],
+    ["5-HT2C", 23, "antagonist"], ["D1", 31, "antagonist"], ["D3", 50, "antagonist"],
+    ["alpha1", 54, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL715", ref: "pdsp",
        note: { ja: "H1 および 5-HT2C 親和性が高く、体重増加・代謝性副作用が生じやすい。", en: "High H1 and 5-HT2C affinity; prone to weight gain and metabolic effects." } }),
 
@@ -186,7 +187,7 @@ export const DRUGS = [
   ], { jpApproved: true, chembl: "CHEMBL1428", ref: "owens2001",
        note: { ja: "日本では小児の強迫性障害に適応をもつ。CYP1A2・2C19 阻害が強い。", en: "Approved in Japan for paediatric OCD; strong CYP1A2/2C19 inhibition." } }),
   D("Fluoxetine", "フルオキセチン", "ssri", [
-    ["SERT", 1.0, "inhibitor"], ["5-HT2C", 55, "antagonist"], ["NET", 240, "inhibitor", null, "flx-net"],
+    ["SERT", 1.0, "inhibitor"], ["5-HT2C", 55, "antagonist"], ["NET", 1480, "inhibitor", "chembl2026", "flx-net"],
   ], { jpApproved: false, chembl: "CHEMBL41", ref: "owens2001",
        note: { ja: "日本では未承認。半減期が長く中止後症状が少ない。小児の適応を持つ国が多い。", en: "Not approved in Japan; long half-life, few discontinuation symptoms; paediatric indications in many countries." } }),
   D("Citalopram", "シタロプラム", "ssri", [
@@ -341,4 +342,4 @@ export const DRUG_BY_NAME = Object.fromEntries(DRUGS.map((d) => [d.name, d]));
 export const CLASS_BY_ID = Object.fromEntries(CLASSES.map((c) => [c.id, c]));
 
 /** データセットのバージョン。配布データを更新したら必ず上げる。 */
-export const DATA_VERSION = 3;
+export const DATA_VERSION = 4;

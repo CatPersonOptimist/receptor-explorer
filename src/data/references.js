@@ -177,8 +177,8 @@ export const BIND_NOTES = {
     en: "Independent determinations at human 5-HT2C span 18–250 nM (median ≈ 95 nM, n = 10); the 15 nM here sits at the most potent edge. Allow for that spread when relating 5-HT2C blockade to appetite and weight.",
   },
   "flx-net": {
-    ja: "ヒト NET での独立した測定 6 件は 440〜2,000 nM（中央値約 1,480 nM）に収まり、広く引用される 240 nM より弱い。いずれの値でも SERT（Ki ≒ 1 nM）との差は 2〜3 桁あり、臨床用量でノルアドレナリン再取り込み阻害は期待できないという結論は変わらない。",
-    en: "Six independent human-NET determinations cluster at 440–2,000 nM (median ≈ 1,480 nM), weaker than the widely quoted 240 nM. Either way the margin over SERT (Ki ≈ 1 nM) is 2–3 orders of magnitude, so the conclusion of negligible noradrenergic action at clinical doses is unchanged.",
+    ja: "ヒト NET での独立した測定 6 件（440〜2,000 nM）の中央値を採った。広く引用される 240 nM より弱い。いずれの値でも SERT（Ki ≒ 1 nM）との差は 2〜3 桁あり、臨床用量でノルアドレナリン再取り込み阻害は期待できないという結論は変わらないが、SERT との選択性は従来の値が示すよりさらに大きい。",
+    en: "Median of six independent human-NET determinations (440–2,000 nM), weaker than the widely quoted 240 nM. Either value leaves a 2–3 order-of-magnitude margin over SERT (Ki ≈ 1 nM), so the conclusion of negligible noradrenergic action at clinical doses is unchanged — but the selectivity for SERT is even greater than the older figure implies.",
   },
   "clon-a2a": {
     ja: "クロニジンは部分作動薬のため、Ki は受容体と G 蛋白の共役状態と放射性リガンドの性質に依存する。ヒト組換え α2A での報告は 3.8〜28 nM に二峰性に分かれ、受託パネルでは 105 nM、別の報告では 853 nM となる。ここに採った低い値は高親和性状態に対応し、臨床用量での血中濃度（約 4〜8 nM）と整合する。出典自体が未確認である点にも注意。",
@@ -189,8 +189,8 @@ export const BIND_NOTES = {
     en: "Two independent human α2C determinations give 1.1–2.9 nM, 30–80× more potent than the 90 nM here. The discrepancy can decide the argument when clozapine's α2C blockade is treated as a point of difference from other agents.",
   },
   "olz-m1": {
-    ja: "ヒトクローン M1 での独立した測定 3 件は 2.1〜10 nM（中央値 4.7 nM）で、本データの 26 nM より強い。オランザピンの抗コリン性負荷はここに示した値より大きい可能性がある。",
-    en: "Three independent determinations at cloned human M1 give 2.1–10 nM (median 4.7 nM), more potent than the 26 nM here. Olanzapine's anticholinergic burden may be greater than this value implies.",
+    ja: "ヒトクローン M1 での独立した測定 3 件（2.1〜10 nM）の中央値を採った。従来この種の表で引用されてきた 26 nM より 5 倍以上強く、オランザピンの抗コリン性負荷は従来の値が示すより大きい。M1 はオランザピンにとって 5-HT2A と並ぶ最高親和性の標的となる。",
+    en: "Median of three independent determinations at cloned human M1 (2.1–10 nM). Over fivefold more potent than the 26 nM usually quoted in tables of this kind, so olanzapine's anticholinergic burden is greater than that figure implies. M1 ranks alongside 5-HT2A as its highest-affinity target.",
   },
   "cloz-m1": {
     ja: "クロザピン本体は M1 拮抗。M1 部分作動は代謝物 N-デスメチルクロザピンの性質であり、両者を区別する必要がある。",

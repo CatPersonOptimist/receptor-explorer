@@ -5,6 +5,8 @@
 
 **教育・参照用途。処方判断は各薬剤の添付文書と最新のガイドラインによること。**
 
+公開先: <https://receptor-explorer-ten.vercel.app/>
+
 ---
 
 ## できること
@@ -80,16 +82,14 @@ npm run reconcile
 
 非商用・個人利用であれば無料の Hobby プランで足りる。
 
-**公開 URL が決まったら `index.html` の 2 行を書き換えること。**
-SNS に貼ったときのカード表示（OGP）に使われる。
+公開 URL は `index.html` の次の 2 行に入っている。
+SNS に貼ったときのカード表示（OGP）に使われるので、
+独自ドメインを設定した場合などはここを合わせること。
 
 ```html
-<meta property="og:url" content="https://receptor-explorer.vercel.app/" />
-<meta property="og:image" content="https://receptor-explorer.vercel.app/og.png" />
+<meta property="og:url" content="https://receptor-explorer-ten.vercel.app/" />
+<meta property="og:image" content="https://receptor-explorer-ten.vercel.app/og.png" />
 ```
-
-既定では Vercel のプロジェクト名が `receptor-explorer` である前提の URL を入れてある。
-独自ドメインを設定した場合もここを合わせる。
 
 ### そのほかの静的ホスティング
 

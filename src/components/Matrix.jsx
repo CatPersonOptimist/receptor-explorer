@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { ACTIONS } from "../data/drugs.js";
 import { REFERENCES, BIND_NOTES } from "../data/references.js";
+import CHEMBL_CHECK from "../data/chembl-check.json";
 import { cellStyle, formatKi, formatPKi } from "../lib/viz.js";
 import { pick } from "../i18n.js";
 
@@ -139,6 +140,7 @@ function CellDetail({ detail, lang, s, onClose }) {
   const refId = hit.src || d.ref;
   const ref = REFERENCES[refId];
   const note = hit.note ? BIND_NOTES[hit.note] : null;
+  const check = CHEMBL_CHECK.entries[`${d.name}|${t.id}`];
 
   return (
     <div className="mt-2 rounded-lg border border-slate-300 bg-slate-50 px-3 py-3 text-sm">
@@ -162,6 +164,21 @@ function CellDetail({ detail, lang, s, onClose }) {
         </button>
       </div>
 
+      {check && (
+        <p
+          className={
+            "mt-2 rounded px-2 py-1.5 text-[11px] leading-relaxed " +
+            (check.flagged ? "bg-amber-50 text-amber-900" : "bg-white text-slate-500")
+          }
+        >
+          <span className="font-medium">{s.chemblCheck}</span>{" "}
+          <span className="font-mono">
+            {check.median} nM
+            {check.n > 1 ? ` [${check.min}–${check.max}, n=${check.n}]` : ` [n=1]`}
+          </span>
+          {check.flagged && <> — {s.chemblDiffers}</>}
+        </p>
+      )}
       {note && <p className="mt-2 text-xs leading-relaxed text-slate-600">{pick(note, lang)}</p>}
       {t.clinical && (
         <p className="mt-2 text-xs leading-relaxed text-slate-600">

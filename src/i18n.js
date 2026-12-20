@@ -62,6 +62,8 @@ const STRINGS = {
       "選択中の薬剤が主たる標的としてもつ受容体について、遮断／活性化で臨床上問題になりやすい事象をまとめる。親和性があることと、臨床用量でその事象が生じることは別である。",
     noClinical: "選択中の薬剤の主たる標的に、登録された臨床対応がありません。",
     unverified: "PubMed 未確認",
+    chemblCheck: "ChEMBL 中央値:",
+    chemblDiffers: "本データと 5 倍以上の差がある。原著のアッセイ条件を確認のこと",
     staleData:
       "読み込み済みのデータより新しい配布データがあります。「既定に戻す」で最新版に切り替えられます。",
     importOk: (n) => `データを読み込みました（${n} 剤）`,
@@ -134,6 +136,8 @@ const STRINGS = {
       "Effects commonly associated with blocking or activating the primary targets of the selected drugs. Having affinity is not the same as producing the effect at clinical doses.",
     noClinical: "No clinical correlates recorded for the primary targets of the current selection.",
     unverified: "not verified on PubMed",
+    chemblCheck: "ChEMBL median:",
+    chemblDiffers: "differs from this dataset by over fivefold; check the assay conditions in the source",
     staleData:
       "A newer bundled dataset is available. Use “Reset to bundled data” to switch to it.",
     importOk: (n) => `Dataset loaded (${n} drugs)`,

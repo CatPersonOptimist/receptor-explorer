@@ -176,7 +176,9 @@ function CellDetail({ detail, lang, s, onClose }) {
             {check.median} nM
             {check.n > 1 ? ` [${check.min}–${check.max}, n=${check.n}]` : ` [n=1]`}
           </span>
+          {check.docs != null && <> · {s.chemblDocs(check.docs)}</>}
           {check.flagged && <> — {s.chemblDiffers}</>}
+          {check.panelOnly && <> {s.chemblPanelOnly}</>}
         </p>
       )}
       {note && <p className="mt-2 text-xs leading-relaxed text-slate-600">{pick(note, lang)}</p>}

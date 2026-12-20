@@ -22,6 +22,17 @@ import { DRUGS } from "../src/data/drugs.js";
 const API = "https://www.ebi.ac.uk/chembl/api/data";
 const CACHE = path.join(process.cwd(), ".chembl-cache.json");
 const FLAG_LOG = 0.7; // 約 5 倍
+
+/**
+ * ChEMBL には、スクリーニングの打ち切り値（「10 μM まで作用なし」など）が
+ * そのまま等号付きの Ki として登録されている文献がある。中央値を押し上げ／
+ * 押し下げて偽の「要確認」を生むため、文献 ID を名指しで除外する。
+ *   CHEMBL3217546: Medchemcomm 2012。PDSP 由来の値を転記したもので、
+ *   100 nM / 1,000 nM / 10,000 nM ちょうどの値は打ち切りとみられる。
+ */
+const CENSOR = { CHEMBL3217546: new Set([100, 1000, 10000]) };
+/** 単一の受託パネル。1 回の測定で、追試がない。 */
+const PANEL_DOC = "CHEMBL1909046"; // DrugMatrix
 const outArg = process.argv.indexOf("--out");
 const OUT = outArg > -1 ? process.argv[outArg + 1] : null;
 
@@ -86,8 +97,9 @@ async function fetchKi(moleculeId, targetId) {
   return (json.activities || [])
     .filter((a) => a.standard_relation === "=" && a.standard_value != null)
     .filter((a) => !/transcription error|author error/i.test(a.data_validity_comment || ""))
-    .map((a) => Number(a.standard_value))
-    .filter((v) => Number.isFinite(v) && v > 0);
+    .map((a) => ({ value: Number(a.standard_value), doc: a.document_chembl_id || "?" }))
+    .filter((a) => Number.isFinite(a.value) && a.value > 0)
+    .filter((a) => !CENSOR[a.doc]?.has(a.value));
 }
 
 // ---- 実行 ----
@@ -120,17 +132,19 @@ for (const d of DRUGS) {
       rows.push({ drug: d.name, target: targetId, ours: ki, action, status: "標的が解決できず" });
       continue;
     }
-    let values = [];
+    let records = [];
     try {
-      values = await fetchKi(mol, tid);
+      records = await fetchKi(mol, tid);
     } catch (e) {
       rows.push({ drug: d.name, target: targetId, ours: ki, action, status: `取得失敗: ${e.message}` });
       continue;
     }
-    if (!values.length) {
+    if (!records.length) {
       rows.push({ drug: d.name, target: targetId, ours: ki, action, status: "ChEMBL に該当なし" });
       continue;
     }
+    const values = records.map((r) => r.value);
+    const docs = new Set(records.map((r) => r.doc));
     const med = median(values);
     const delta = Math.log10(ki) - Math.log10(med);
     rows.push({
@@ -142,6 +156,8 @@ for (const d of DRUGS) {
       chemblMin: Number(Math.min(...values).toPrecision(3)),
       chemblMax: Number(Math.max(...values).toPrecision(3)),
       n: values.length,
+      docs: docs.size,
+      panelOnly: docs.size === 1 && docs.has(PANEL_DOC),
       deltaLog: Number(delta.toFixed(2)),
       status: Math.abs(delta) >= FLAG_LOG ? "要確認" : "一致",
     });
@@ -160,7 +176,8 @@ console.log(`照合 ${rows.length} 件: 一致 ${agree.length} / 要確認 ${fla
 
 const fmt = (r) =>
   `${r.drug} × ${r.target}（${r.action}）  本データ ${r.ours} nM  ChEMBL 中央値 ${r.chemblMedian} nM ` +
-  `[${r.chemblMin}–${r.chemblMax}, n=${r.n}]  Δlog10 = ${r.deltaLog > 0 ? "+" : ""}${r.deltaLog}`;
+  `[${r.chemblMin}–${r.chemblMax}, n=${r.n}, 文献 ${r.docs}]  Δlog10 = ${r.deltaLog > 0 ? "+" : ""}${r.deltaLog}` +
+  (r.panelOnly ? "  ※受託パネル 1 件のみ" : "");
 
 if (flagged.length) {
   console.log("── 要確認（ChEMBL 中央値と 5 倍以上の差）──");
@@ -191,6 +208,8 @@ for (const r of rows) {
     min: r.chemblMin,
     max: r.chemblMax,
     n: r.n,
+    docs: r.docs,
+    panelOnly: r.panelOnly || false,
     delta: r.deltaLog,
     flagged: r.status === "要確認",
   };

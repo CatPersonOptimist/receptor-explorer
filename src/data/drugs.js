@@ -69,7 +69,7 @@ export const DRUGS = [
 
   D("Olanzapine", "オランザピン", "sga", [
     ["5-HT2A", 4.0, "antagonist"], ["H1", 7.0, "antagonist"], ["5-HT6", 10, "antagonist"],
-    ["M3", 13, "antagonist"], ["M1", 26, "antagonist"], ["M2", 18, "antagonist"],
+    ["M3", 13, "antagonist"], ["M1", 26, "antagonist", null, "olz-m1"], ["M2", 18, "antagonist"],
     ["M4", 13, "antagonist"], ["D2", 20, "antagonist"], ["5-HT2C", 23, "antagonist"],
     ["D1", 31, "antagonist"], ["D3", 50, "antagonist"], ["alpha1", 54, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL715", ref: "pdsp",
@@ -91,7 +91,7 @@ export const DRUGS = [
     ["H1", 1.1, "antagonist"], ["M1", 1.4, "antagonist", "chembl2026", "cloz-m1"],
     ["5-HT2A", 4.0, "antagonist"], ["alpha1", 4.0, "antagonist"], ["5-HT6", 4.0, "antagonist"],
     ["5-HT2C", 5.0, "antagonist"], ["5-HT7", 18, "antagonist"], ["M3", 20, "antagonist"],
-    ["M4", 15, "antagonist"], ["D4", 24, "antagonist"], ["alpha2C", 90, "antagonist"],
+    ["M4", 15, "antagonist"], ["D4", 24, "antagonist"], ["alpha2C", 90, "antagonist", null, "cloz-a2c"],
     ["D2", 130, "antagonist"], ["D1", 140, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL42", ref: "pdsp",
        note: { ja: "治療抵抗性統合失調症に対する唯一の確立した選択肢。D2 親和性は相対的に低い。", en: "The only established option for treatment-resistant schizophrenia; D2 affinity is comparatively low." },
@@ -103,16 +103,19 @@ export const DRUGS = [
 
   D("Aripiprazole", "アリピプラゾール", "sga", [
     ["D2", 0.34, "partial"], ["5-HT2B", 0.4, "inverse"], ["D3", 0.8, "partial"],
-    ["5-HT1A", 1.7, "partial"], ["5-HT2A", 3.4, "antagonist"], ["5-HT2C", 15, "antagonist"],
+    ["5-HT1A", 1.7, "partial"], ["5-HT2A", 3.4, "antagonist"],
+    ["5-HT2C", 15, "antagonist", null, "ari-5ht2c"],
     ["5-HT7", 39, "antagonist"], ["D4", 44, "antagonist"], ["alpha1", 57, "antagonist"],
     ["H1", 61, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL1112", ref: "pdsp",
        note: { ja: "D2 部分作動（ドパミン・パーシャルアゴニスト）。アカシジアが比較的多い。", en: "D2 partial agonist; akathisia is relatively common." } }),
 
   D("Brexpiprazole", "ブレクスピプラゾール", "sga", [
-    ["5-HT1A", 0.12, "partial"], ["alpha1", 0.17, "antagonist"], ["D2", 0.3, "partial"],
+    ["5-HT1A", 0.12, "partial", null, "brex-chembl"], ["alpha1", 0.17, "antagonist"],
+    ["D2", 0.3, "partial"],
     ["5-HT2A", 0.47, "antagonist"], ["alpha2C", 0.59, "antagonist"], ["D3", 1.1, "partial"],
-    ["5-HT2B", 1.1, "antagonist"], ["5-HT7", 3.7, "antagonist"], ["H1", 19, "antagonist"],
+    ["5-HT2B", 1.1, "antagonist"], ["5-HT7", 3.7, "antagonist", null, "brex-chembl"],
+    ["H1", 19, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL2104993", ref: "maeda2014",
        note: { ja: "D2 部分作動の内活性がアリピプラゾールより低く、5-HT1A 部分作動が強い。", en: "Lower D2 intrinsic activity than aripiprazole, with stronger 5-HT1A partial agonism." } }),
 
@@ -137,7 +140,8 @@ export const DRUGS = [
        note: { ja: "H1・M1 親和性がほぼ無視でき、鎮静・体重増加が少ない。", en: "Negligible H1/M1 affinity; little sedation or weight gain." } }),
 
   D("Asenapine", "アセナピン", "sga", [
-    ["5-HT2C", 0.03, "antagonist"], ["5-HT2A", 0.06, "antagonist"], ["5-HT7", 0.13, "antagonist"],
+    ["5-HT2C", 0.03, "antagonist"], ["5-HT2A", 0.06, "antagonist", null, "asen-5ht2a"],
+    ["5-HT7", 0.13, "antagonist"],
     ["5-HT2B", 0.18, "antagonist"], ["5-HT6", 0.25, "antagonist"], ["D3", 0.42, "antagonist"],
     ["H1", 1.0, "antagonist"], ["D4", 1.1, "antagonist"], ["alpha1", 1.2, "antagonist"],
     ["alpha2C", 1.2, "antagonist"], ["D2", 1.3, "antagonist"], ["D1", 1.4, "antagonist"],
@@ -182,7 +186,7 @@ export const DRUGS = [
   ], { jpApproved: true, chembl: "CHEMBL1428", ref: "owens2001",
        note: { ja: "日本では小児の強迫性障害に適応をもつ。CYP1A2・2C19 阻害が強い。", en: "Approved in Japan for paediatric OCD; strong CYP1A2/2C19 inhibition." } }),
   D("Fluoxetine", "フルオキセチン", "ssri", [
-    ["SERT", 1.0, "inhibitor"], ["5-HT2C", 55, "antagonist"], ["NET", 240, "inhibitor"],
+    ["SERT", 1.0, "inhibitor"], ["5-HT2C", 55, "antagonist"], ["NET", 240, "inhibitor", null, "flx-net"],
   ], { jpApproved: false, chembl: "CHEMBL41", ref: "owens2001",
        note: { ja: "日本では未承認。半減期が長く中止後症状が少ない。小児の適応を持つ国が多い。", en: "Not approved in Japan; long half-life, few discontinuation symptoms; paediatric indications in many countries." } }),
   D("Citalopram", "シタロプラム", "ssri", [
@@ -269,7 +273,8 @@ export const DRUGS = [
   ], { jpApproved: true, chembl: "CHEMBL1114", ref: "uhlen1994",
        note: { ja: "α2A 選択性が高く、クロニジンより鎮静が少ない。日本では小児・成人の ADHD に適応。", en: "α2A-selective, less sedating than clonidine. Approved in Japan for paediatric and adult ADHD." } }),
   D("Clonidine", "クロニジン", "adhd", [
-    ["alpha2A", 3.0, "agonist"], ["alpha2C", 8.0, "agonist"], ["alpha2B", 11, "agonist"],
+    ["alpha2A", 3.0, "agonist", null, "clon-a2a"], ["alpha2C", 8.0, "agonist"],
+    ["alpha2B", 11, "agonist"],
     ["alpha1", 316, "antagonist"],
   ], { jpApproved: true, chembl: "CHEMBL134", ref: "uhlen1994",
        note: { ja: "日本では高血圧の適応のみ（ADHD・PTSD への使用は適応外）。", en: "In Japan approved for hypertension only; ADHD/PTSD use is off-label." } }),
@@ -336,4 +341,4 @@ export const DRUG_BY_NAME = Object.fromEntries(DRUGS.map((d) => [d.name, d]));
 export const CLASS_BY_ID = Object.fromEntries(CLASSES.map((c) => [c.id, c]));
 
 /** データセットのバージョン。配布データを更新したら必ず上げる。 */
-export const DATA_VERSION = 2;
+export const DATA_VERSION = 3;

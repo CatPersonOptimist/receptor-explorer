@@ -116,8 +116,11 @@ export const REFERENCES = {
     pmid: 16515684,
   },
   uhlen1994: {
-    label: "Uhlén S, et al. 1994",
-    detail: "α2 アドレナリン受容体サブタイプ選択性",
+    label: "Uhlén S, et al.（年次・誌名を特定できず）",
+    detail:
+      "α2 アドレナリン受容体サブタイプ選択性。PubMed で該当文献を同定できなかった。" +
+      "同グループの Uhlén 1995（Pharmacol Toxicol 76:353-64, PMID 7479575）はモルモット組織での" +
+      "サブタイプ比較であり、ヒト受容体の値ではない。サブタイプ間の序列は参考にとどめること。",
     pmid: null,
     unverified: true,
   },
@@ -161,6 +164,34 @@ export const REFERENCES = {
 
 /** 個々の結合値に付す注記 */
 export const BIND_NOTES = {
+  "asen-5ht2a": {
+    ja: "ChEMBL には 397 nM（2001 年の医薬品化学論文 1 件）が登録されているが、アセナピンの 5-HT2A 親和性をサブナノモル濃度と報告する原著（Shahid 2009）と 4 桁食い違う。別化合物の値の取り違えとみられるため採用しない。",
+    en: "ChEMBL lists 397 nM from a single 2001 med-chem paper, four orders of magnitude from the originator report of sub-nanomolar 5-HT2A affinity (Shahid 2009). Treated as a mis-mapped entry and not adopted.",
+  },
+  "brex-chembl": {
+    ja: "ChEMBL では 5-HT1A 9.5 nM・5-HT7 26 nM が 2017〜2021 年の医薬品化学論文 5 件に現れるが、いずれもブレクスピプラゾールを対照化合物として同一の値を再掲したものとみられ、独立した追試ではない。創薬元による全体特性評価（Maeda 2014）の値を採る。",
+    en: "ChEMBL's 9.5 nM (5-HT1A) and 26 nM (5-HT7) recur across five 2017–2021 med-chem papers that use brexpiprazole as a reference compound — pseudo-replication of one determination rather than independent confirmation. The originator's characterisation (Maeda 2014) is used instead.",
+  },
+  "ari-5ht2c": {
+    ja: "ヒト 5-HT2C での独立した測定は 18〜250 nM に広がり（中央値約 95 nM、10 件）、本データの 15 nM はその最も強い端にある。5-HT2C 遮断と食欲・体重への影響を論じる際は、この幅を見込むこと。",
+    en: "Independent determinations at human 5-HT2C span 18–250 nM (median ≈ 95 nM, n = 10); the 15 nM here sits at the most potent edge. Allow for that spread when relating 5-HT2C blockade to appetite and weight.",
+  },
+  "flx-net": {
+    ja: "ヒト NET での独立した測定 6 件は 440〜2,000 nM（中央値約 1,480 nM）に収まり、広く引用される 240 nM より弱い。いずれの値でも SERT（Ki ≒ 1 nM）との差は 2〜3 桁あり、臨床用量でノルアドレナリン再取り込み阻害は期待できないという結論は変わらない。",
+    en: "Six independent human-NET determinations cluster at 440–2,000 nM (median ≈ 1,480 nM), weaker than the widely quoted 240 nM. Either way the margin over SERT (Ki ≈ 1 nM) is 2–3 orders of magnitude, so the conclusion of negligible noradrenergic action at clinical doses is unchanged.",
+  },
+  "clon-a2a": {
+    ja: "クロニジンは部分作動薬のため、Ki は受容体と G 蛋白の共役状態と放射性リガンドの性質に依存する。ヒト組換え α2A での報告は 3.8〜28 nM に二峰性に分かれ、受託パネルでは 105 nM、別の報告では 853 nM となる。ここに採った低い値は高親和性状態に対応し、臨床用量での血中濃度（約 4〜8 nM）と整合する。出典自体が未確認である点にも注意。",
+    en: "Clonidine is a partial agonist, so its Ki depends on receptor–G-protein coupling state and on the radioligand. Human recombinant α2A reports fall into two groups (3.8–28 nM), with 105 nM from a commercial panel and 853 nM in one paper. The low value used here corresponds to the high-affinity state and is consistent with therapeutic plasma concentrations (≈ 4–8 nM). Note that the source itself is unverified.",
+  },
+  "cloz-a2c": {
+    ja: "ヒト α2C での独立した測定 2 件は 1.1〜2.9 nM で、本データの 90 nM より 30〜80 倍強い。クロザピンの α2C 遮断を他剤との差として論じる場合、この食い違いが結論を左右しうる。",
+    en: "Two independent human α2C determinations give 1.1–2.9 nM, 30–80× more potent than the 90 nM here. The discrepancy can decide the argument when clozapine's α2C blockade is treated as a point of difference from other agents.",
+  },
+  "olz-m1": {
+    ja: "ヒトクローン M1 での独立した測定 3 件は 2.1〜10 nM（中央値 4.7 nM）で、本データの 26 nM より強い。オランザピンの抗コリン性負荷はここに示した値より大きい可能性がある。",
+    en: "Three independent determinations at cloned human M1 give 2.1–10 nM (median 4.7 nM), more potent than the 26 nM here. Olanzapine's anticholinergic burden may be greater than this value implies.",
+  },
   "cloz-m1": {
     ja: "クロザピン本体は M1 拮抗。M1 部分作動は代謝物 N-デスメチルクロザピンの性質であり、両者を区別する必要がある。",
     en: "Clozapine itself is an M1 antagonist; M1 partial agonism belongs to the metabolite N-desmethylclozapine.",

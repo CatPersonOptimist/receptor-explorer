@@ -64,6 +64,8 @@ const STRINGS = {
     unverified: "PubMed 未確認",
     chemblCheck: "ChEMBL 中央値:",
     chemblDiffers: "本データと 5 倍以上の差がある。原著のアッセイ条件を確認のこと",
+    chemblDocs: (n) => `文献 ${n} 件`,
+    chemblPanelOnly: "（受託スクリーニングパネル 1 件のみが根拠。追試がない）",
     staleData:
       "読み込み済みのデータより新しい配布データがあります。「既定に戻す」で最新版に切り替えられます。",
     importOk: (n) => `データを読み込みました（${n} 剤）`,
@@ -138,6 +140,8 @@ const STRINGS = {
     unverified: "not verified on PubMed",
     chemblCheck: "ChEMBL median:",
     chemblDiffers: "differs from this dataset by over fivefold; check the assay conditions in the source",
+    chemblDocs: (n) => `${n} document${n === 1 ? "" : "s"}`,
+    chemblPanelOnly: "(supported only by one commercial screening panel, with no replication)",
     staleData:
       "A newer bundled dataset is available. Use “Reset to bundled data” to switch to it.",
     importOk: (n) => `Dataset loaded (${n} drugs)`,

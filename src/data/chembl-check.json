@@ -1,0 +1,1526 @@
+{
+ "generated": "2026-12-20",
+ "flagLog": 0.7,
+ "entries": {
+  "Haloperidol|D2": {
+   "median": 1.55,
+   "min": 0.12,
+   "max": 6400,
+   "n": 104,
+   "docs": 92,
+   "panelOnly": false,
+   "delta": -0.04,
+   "flagged": false
+  },
+  "Haloperidol|D3": {
+   "median": 6.3,
+   "min": 0.69,
+   "max": 115,
+   "n": 53,
+   "docs": 50,
+   "panelOnly": false,
+   "delta": -0.4,
+   "flagged": false
+  },
+  "Haloperidol|D4": {
+   "median": 5,
+   "min": 0.74,
+   "max": 198,
+   "n": 45,
+   "docs": 42,
+   "panelOnly": false,
+   "delta": -0.22,
+   "flagged": false
+  },
+  "Haloperidol|sigma1": {
+   "median": 2.53,
+   "min": 0.2,
+   "max": 40,
+   "n": 57,
+   "docs": 52,
+   "panelOnly": false,
+   "delta": 0.07,
+   "flagged": false
+  },
+  "Haloperidol|alpha1": {
+   "median": 11.5,
+   "min": 11,
+   "max": 12,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0.02,
+   "flagged": false
+  },
+  "Haloperidol|5-HT2A": {
+   "median": 120,
+   "min": 21,
+   "max": 435,
+   "n": 19,
+   "docs": 18,
+   "panelOnly": false,
+   "delta": -0.19,
+   "flagged": false
+  },
+  "Haloperidol|D1": {
+   "median": 94.5,
+   "min": 6.17,
+   "max": 270,
+   "n": 10,
+   "docs": 10,
+   "panelOnly": false,
+   "delta": 0.1,
+   "flagged": false
+  },
+  "Haloperidol|H1": {
+   "median": 440,
+   "min": 323,
+   "max": 780,
+   "n": 6,
+   "docs": 6,
+   "panelOnly": false,
+   "delta": 0.61,
+   "flagged": false
+  },
+  "Chlorpromazine|D2": {
+   "median": 4.06,
+   "min": 1.2,
+   "max": 18,
+   "n": 9,
+   "docs": 9,
+   "panelOnly": false,
+   "delta": -0.31,
+   "flagged": false
+  },
+  "Chlorpromazine|H1": {
+   "median": 3.1,
+   "min": 1.96,
+   "max": 4.25,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.01,
+   "flagged": false
+  },
+  "Chlorpromazine|5-HT2A": {
+   "median": 5.9,
+   "min": 1.1,
+   "max": 12,
+   "n": 5,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": -0.23,
+   "flagged": false
+  },
+  "Chlorpromazine|5-HT2C": {
+   "median": 30,
+   "min": 2.74,
+   "max": 39.8,
+   "n": 5,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": -0.36,
+   "flagged": false
+  },
+  "Chlorpromazine|M1": {
+   "median": 72.9,
+   "min": 20,
+   "max": 126,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.19,
+   "flagged": false
+  },
+  "Chlorpromazine|D1": {
+   "median": 104,
+   "min": 96,
+   "max": 112,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.14,
+   "flagged": false
+  },
+  "Chlorpromazine|alpha2A": {
+   "median": 132,
+   "min": 132,
+   "max": 132,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.14,
+   "flagged": false
+  },
+  "Risperidone|5-HT2A": {
+   "median": 0.5,
+   "min": 0.099,
+   "max": 1,
+   "n": 21,
+   "docs": 20,
+   "panelOnly": false,
+   "delta": -0.4,
+   "flagged": false
+  },
+  "Risperidone|alpha1": {
+   "median": 3,
+   "min": 2.3,
+   "max": 10,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": -0.18,
+   "flagged": false
+  },
+  "Risperidone|5-HT7": {
+   "median": 2.65,
+   "min": 0.4,
+   "max": 10,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": 0.05,
+   "flagged": false
+  },
+  "Risperidone|D2": {
+   "median": 3.85,
+   "min": 0.44,
+   "max": 11.6,
+   "n": 20,
+   "docs": 20,
+   "panelOnly": false,
+   "delta": -0.09,
+   "flagged": false
+  },
+  "Risperidone|D4": {
+   "median": 9.25,
+   "min": 6.2,
+   "max": 16,
+   "n": 6,
+   "docs": 6,
+   "panelOnly": false,
+   "delta": -0.06,
+   "flagged": false
+  },
+  "Risperidone|alpha2C": {
+   "median": 3.2,
+   "min": 1.39,
+   "max": 10,
+   "n": 3,
+   "docs": 3,
+   "panelOnly": false,
+   "delta": 0.4,
+   "flagged": false
+  },
+  "Risperidone|D3": {
+   "median": 13,
+   "min": 6.7,
+   "max": 31,
+   "n": 11,
+   "docs": 11,
+   "panelOnly": false,
+   "delta": -0.16,
+   "flagged": false
+  },
+  "Risperidone|H1": {
+   "median": 20,
+   "min": 2.6,
+   "max": 88,
+   "n": 9,
+   "docs": 9,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Risperidone|5-HT2C": {
+   "median": 16.7,
+   "min": 2.43,
+   "max": 91.2,
+   "n": 18,
+   "docs": 18,
+   "panelOnly": false,
+   "delta": 0.28,
+   "flagged": false
+  },
+  "Paliperidone|5-HT2A": {
+   "median": 0.83,
+   "min": 0.83,
+   "max": 0.83,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.16,
+   "flagged": false
+  },
+  "Paliperidone|5-HT7": {
+   "median": 6.8,
+   "min": 6.8,
+   "max": 6.8,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -0.4,
+   "flagged": false
+  },
+  "Paliperidone|alpha1": {
+   "median": 11,
+   "min": 11,
+   "max": 11,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -0.44,
+   "flagged": false
+  },
+  "Paliperidone|D2": {
+   "median": 1.6,
+   "min": 1.6,
+   "max": 1.6,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.42,
+   "flagged": false
+  },
+  "Paliperidone|alpha2C": {
+   "median": 2.7,
+   "min": 2.7,
+   "max": 2.7,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.27,
+   "flagged": false
+  },
+  "Paliperidone|D3": {
+   "median": 7.5,
+   "min": 7.5,
+   "max": 7.5,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -0.1,
+   "flagged": false
+  },
+  "Paliperidone|H1": {
+   "median": 34,
+   "min": 34,
+   "max": 34,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -0.25,
+   "flagged": false
+  },
+  "Olanzapine|5-HT2A": {
+   "median": 3.65,
+   "min": 0.42,
+   "max": 6.2,
+   "n": 24,
+   "docs": 22,
+   "panelOnly": false,
+   "delta": 0.04,
+   "flagged": false
+  },
+  "Olanzapine|M1": {
+   "median": 4.7,
+   "min": 2.1,
+   "max": 10,
+   "n": 3,
+   "docs": 3,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Olanzapine|H1": {
+   "median": 3.15,
+   "min": 1.2,
+   "max": 10,
+   "n": 10,
+   "docs": 10,
+   "panelOnly": false,
+   "delta": 0.35,
+   "flagged": false
+  },
+  "Olanzapine|5-HT6": {
+   "median": 7,
+   "min": 5,
+   "max": 10.7,
+   "n": 21,
+   "docs": 20,
+   "panelOnly": false,
+   "delta": 0.15,
+   "flagged": false
+  },
+  "Olanzapine|M3": {
+   "median": 83,
+   "min": 83,
+   "max": 83,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": -0.81,
+   "flagged": true
+  },
+  "Olanzapine|M4": {
+   "median": 17.3,
+   "min": 12.6,
+   "max": 22,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.12,
+   "flagged": false
+  },
+  "Olanzapine|D2": {
+   "median": 19.9,
+   "min": 2.1,
+   "max": 174,
+   "n": 29,
+   "docs": 25,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Olanzapine|5-HT2C": {
+   "median": 8.55,
+   "min": 2.8,
+   "max": 14,
+   "n": 12,
+   "docs": 12,
+   "panelOnly": false,
+   "delta": 0.43,
+   "flagged": false
+  },
+  "Olanzapine|D1": {
+   "median": 52,
+   "min": 10,
+   "max": 250,
+   "n": 8,
+   "docs": 8,
+   "panelOnly": false,
+   "delta": -0.22,
+   "flagged": false
+  },
+  "Olanzapine|D3": {
+   "median": 43,
+   "min": 19.9,
+   "max": 62,
+   "n": 11,
+   "docs": 11,
+   "panelOnly": false,
+   "delta": 0.07,
+   "flagged": false
+  },
+  "Olanzapine|alpha1": {
+   "median": 60,
+   "min": 60,
+   "max": 60,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.05,
+   "flagged": false
+  },
+  "Quetiapine|H1": {
+   "median": 10,
+   "min": 4.6,
+   "max": 21,
+   "n": 7,
+   "docs": 7,
+   "panelOnly": false,
+   "delta": 0.04,
+   "flagged": false
+  },
+  "Quetiapine|alpha1": {
+   "median": 20,
+   "min": 20,
+   "max": 20,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -0.12,
+   "flagged": false
+  },
+  "Quetiapine|5-HT2A": {
+   "median": 120,
+   "min": 31,
+   "max": 220,
+   "n": 11,
+   "docs": 10,
+   "panelOnly": false,
+   "delta": -0.5,
+   "flagged": false
+  },
+  "Quetiapine|M1": {
+   "median": 249,
+   "min": 56,
+   "max": 630,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": -0.32,
+   "flagged": false
+  },
+  "Quetiapine|D2": {
+   "median": 245,
+   "min": 63.1,
+   "max": 443,
+   "n": 8,
+   "docs": 8,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Quetiapine|5-HT1A": {
+   "median": 205,
+   "min": 79.4,
+   "max": 830,
+   "n": 6,
+   "docs": 6,
+   "panelOnly": false,
+   "delta": 0.17,
+   "flagged": false
+  },
+  "Quetiapine|5-HT7": {
+   "median": 63.1,
+   "min": 63.1,
+   "max": 63.1,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.69,
+   "flagged": false
+  },
+  "Quetiapine|alpha2C": {
+   "median": 61.1,
+   "min": 61.1,
+   "max": 61.1,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 1,
+   "flagged": true
+  },
+  "Quetiapine|D1": {
+   "median": 845,
+   "min": 215,
+   "max": 4240,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": 0.15,
+   "flagged": false
+  },
+  "Quetiapine|5-HT2C": {
+   "median": 1730,
+   "min": 1400,
+   "max": 3820,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.06,
+   "flagged": false
+  },
+  "Clozapine|H1": {
+   "median": 1.8,
+   "min": 0.571,
+   "max": 17,
+   "n": 10,
+   "docs": 10,
+   "panelOnly": false,
+   "delta": -0.21,
+   "flagged": false
+  },
+  "Clozapine|M1": {
+   "median": 1.8,
+   "min": 0.98,
+   "max": 6.31,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.11,
+   "flagged": false
+  },
+  "Clozapine|5-HT2A": {
+   "median": 9.12,
+   "min": 1.2,
+   "max": 230,
+   "n": 41,
+   "docs": 36,
+   "panelOnly": false,
+   "delta": -0.36,
+   "flagged": false
+  },
+  "Clozapine|alpha1": {
+   "median": 19,
+   "min": 10,
+   "max": 19,
+   "n": 3,
+   "docs": 3,
+   "panelOnly": false,
+   "delta": -0.68,
+   "flagged": false
+  },
+  "Clozapine|5-HT6": {
+   "median": 6.03,
+   "min": 4,
+   "max": 17,
+   "n": 15,
+   "docs": 13,
+   "panelOnly": false,
+   "delta": -0.18,
+   "flagged": false
+  },
+  "Clozapine|5-HT2C": {
+   "median": 10.5,
+   "min": 2.88,
+   "max": 73,
+   "n": 25,
+   "docs": 22,
+   "panelOnly": false,
+   "delta": -0.32,
+   "flagged": false
+  },
+  "Clozapine|5-HT7": {
+   "median": 19,
+   "min": 5.5,
+   "max": 62,
+   "n": 30,
+   "docs": 28,
+   "panelOnly": false,
+   "delta": -0.02,
+   "flagged": false
+  },
+  "Clozapine|M3": {
+   "median": 17,
+   "min": 17,
+   "max": 17,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.07,
+   "flagged": false
+  },
+  "Clozapine|M4": {
+   "median": 9.45,
+   "min": 6.3,
+   "max": 12.6,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0.2,
+   "flagged": false
+  },
+  "Clozapine|D4": {
+   "median": 17.5,
+   "min": 10,
+   "max": 9000,
+   "n": 54,
+   "docs": 52,
+   "panelOnly": false,
+   "delta": 0.14,
+   "flagged": false
+  },
+  "Clozapine|alpha2C": {
+   "median": 2.02,
+   "min": 1.14,
+   "max": 2.9,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 1.65,
+   "flagged": true
+  },
+  "Clozapine|D2": {
+   "median": 102,
+   "min": 7.11,
+   "max": 876,
+   "n": 79,
+   "docs": 65,
+   "panelOnly": false,
+   "delta": 0.1,
+   "flagged": false
+  },
+  "Clozapine|D1": {
+   "median": 71,
+   "min": 7.5,
+   "max": 540,
+   "n": 14,
+   "docs": 14,
+   "panelOnly": false,
+   "delta": 0.29,
+   "flagged": false
+  },
+  "Aripiprazole|D2": {
+   "median": 1.6,
+   "min": 0.2,
+   "max": 2180,
+   "n": 39,
+   "docs": 32,
+   "panelOnly": false,
+   "delta": -0.67,
+   "flagged": false
+  },
+  "Aripiprazole|5-HT2B": {
+   "median": 1.26,
+   "min": 0.36,
+   "max": 5.6,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.5,
+   "flagged": false
+  },
+  "Aripiprazole|D3": {
+   "median": 3.98,
+   "min": 0.8,
+   "max": 19,
+   "n": 23,
+   "docs": 22,
+   "panelOnly": false,
+   "delta": -0.7,
+   "flagged": false
+  },
+  "Aripiprazole|5-HT1A": {
+   "median": 6.3,
+   "min": 1.7,
+   "max": 30,
+   "n": 20,
+   "docs": 18,
+   "panelOnly": false,
+   "delta": -0.57,
+   "flagged": false
+  },
+  "Aripiprazole|5-HT2A": {
+   "median": 9,
+   "min": 0.8,
+   "max": 63,
+   "n": 31,
+   "docs": 28,
+   "panelOnly": false,
+   "delta": -0.42,
+   "flagged": false
+  },
+  "Aripiprazole|5-HT2C": {
+   "median": 95.5,
+   "min": 18.2,
+   "max": 250,
+   "n": 10,
+   "docs": 9,
+   "panelOnly": false,
+   "delta": -0.8,
+   "flagged": true
+  },
+  "Aripiprazole|5-HT7": {
+   "median": 12.2,
+   "min": 10,
+   "max": 63.1,
+   "n": 8,
+   "docs": 8,
+   "panelOnly": false,
+   "delta": 0.51,
+   "flagged": false
+  },
+  "Aripiprazole|D4": {
+   "median": 90.5,
+   "min": 44,
+   "max": 510,
+   "n": 14,
+   "docs": 13,
+   "panelOnly": false,
+   "delta": -0.31,
+   "flagged": false
+  },
+  "Aripiprazole|alpha1": {
+   "median": 17.4,
+   "min": 8.9,
+   "max": 26,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0.51,
+   "flagged": false
+  },
+  "Aripiprazole|H1": {
+   "median": 28,
+   "min": 25.1,
+   "max": 61,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": 0.34,
+   "flagged": false
+  },
+  "Brexpiprazole|5-HT1A": {
+   "median": 9.5,
+   "min": 9.5,
+   "max": 15,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -1.9,
+   "flagged": true
+  },
+  "Brexpiprazole|5-HT7": {
+   "median": 26,
+   "min": 19,
+   "max": 26,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.85,
+   "flagged": true
+  },
+  "Ziprasidone|5-HT2A": {
+   "median": 0.3,
+   "min": 0.08,
+   "max": 1.7,
+   "n": 9,
+   "docs": 8,
+   "panelOnly": false,
+   "delta": 0.12,
+   "flagged": false
+  },
+  "Ziprasidone|5-HT2C": {
+   "median": 1.3,
+   "min": 0.55,
+   "max": 13,
+   "n": 7,
+   "docs": 7,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Ziprasidone|5-HT1A": {
+   "median": 2.5,
+   "min": 1.58,
+   "max": 37,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": 0.13,
+   "flagged": false
+  },
+  "Ziprasidone|D2": {
+   "median": 2.95,
+   "min": 0.8,
+   "max": 12.6,
+   "n": 14,
+   "docs": 13,
+   "panelOnly": false,
+   "delta": 0.21,
+   "flagged": false
+  },
+  "Ziprasidone|D3": {
+   "median": 7.2,
+   "min": 6.31,
+   "max": 10,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Ziprasidone|5-HT7": {
+   "median": 5.01,
+   "min": 5,
+   "max": 6,
+   "n": 3,
+   "docs": 3,
+   "panelOnly": false,
+   "delta": 0.27,
+   "flagged": false
+  },
+  "Ziprasidone|alpha1": {
+   "median": 6,
+   "min": 6,
+   "max": 6,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.26,
+   "flagged": false
+  },
+  "Ziprasidone|H1": {
+   "median": 47,
+   "min": 5.3,
+   "max": 510,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Ziprasidone|SERT": {
+   "median": 79.4,
+   "min": 53,
+   "max": 112,
+   "n": 3,
+   "docs": 3,
+   "panelOnly": false,
+   "delta": -0.18,
+   "flagged": false
+  },
+  "Lurasidone|5-HT7": {
+   "median": 0.5,
+   "min": 0.5,
+   "max": 0.5,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Lurasidone|D2": {
+   "median": 1.7,
+   "min": 1.7,
+   "max": 1.7,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Lurasidone|5-HT2A": {
+   "median": 2,
+   "min": 2,
+   "max": 2,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Lurasidone|5-HT1A": {
+   "median": 6.7,
+   "min": 6.7,
+   "max": 6.7,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -0.02,
+   "flagged": false
+  },
+  "Asenapine|5-HT2A": {
+   "median": 397,
+   "min": 397,
+   "max": 397,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -3.82,
+   "flagged": true
+  },
+  "Escitalopram|SERT": {
+   "median": 1.99,
+   "min": 1,
+   "max": 7880,
+   "n": 6,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.26,
+   "flagged": false
+  },
+  "Sertraline|SERT": {
+   "median": 0.075,
+   "min": 0.075,
+   "max": 0.075,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.59,
+   "flagged": false
+  },
+  "Sertraline|DAT": {
+   "median": 25.8,
+   "min": 25.8,
+   "max": 25.8,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": -0.01,
+   "flagged": false
+  },
+  "Sertraline|sigma1": {
+   "median": 43.1,
+   "min": 29.3,
+   "max": 57,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0.12,
+   "flagged": false
+  },
+  "Paroxetine|SERT": {
+   "median": 0.11,
+   "min": 0.04,
+   "max": 0.8,
+   "n": 11,
+   "docs": 9,
+   "panelOnly": false,
+   "delta": 0.07,
+   "flagged": false
+  },
+  "Paroxetine|NET": {
+   "median": 90,
+   "min": 86,
+   "max": 145,
+   "n": 3,
+   "docs": 3,
+   "panelOnly": false,
+   "delta": -0.35,
+   "flagged": false
+  },
+  "Paroxetine|M1": {
+   "median": 35,
+   "min": 35,
+   "max": 35,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.49,
+   "flagged": false
+  },
+  "Fluoxetine|SERT": {
+   "median": 2.2,
+   "min": 0.271,
+   "max": 98,
+   "n": 14,
+   "docs": 14,
+   "panelOnly": false,
+   "delta": -0.34,
+   "flagged": false
+  },
+  "Fluoxetine|5-HT2C": {
+   "median": 62,
+   "min": 62,
+   "max": 62,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": -0.05,
+   "flagged": false
+  },
+  "Fluoxetine|NET": {
+   "median": 1480,
+   "min": 440,
+   "max": 2000,
+   "n": 6,
+   "docs": 6,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Citalopram|SERT": {
+   "median": 4.38,
+   "min": 0.479,
+   "max": 32.8,
+   "n": 8,
+   "docs": 6,
+   "panelOnly": false,
+   "delta": -0.5,
+   "flagged": false
+  },
+  "Citalopram|H1": {
+   "median": 371,
+   "min": 371,
+   "max": 371,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.01,
+   "flagged": false
+  },
+  "Duloxetine|SERT": {
+   "median": 1.4,
+   "min": 0.24,
+   "max": 5,
+   "n": 9,
+   "docs": 8,
+   "panelOnly": false,
+   "delta": -0.24,
+   "flagged": false
+  },
+  "Duloxetine|NET": {
+   "median": 7.94,
+   "min": 4.6,
+   "max": 45,
+   "n": 11,
+   "docs": 10,
+   "panelOnly": false,
+   "delta": -0.02,
+   "flagged": false
+  },
+  "Duloxetine|DAT": {
+   "median": 370,
+   "min": 240,
+   "max": 484,
+   "n": 9,
+   "docs": 9,
+   "panelOnly": false,
+   "delta": -0.19,
+   "flagged": false
+  },
+  "Venlafaxine|SERT": {
+   "median": 25,
+   "min": 3.81,
+   "max": 113,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": -0.45,
+   "flagged": false
+  },
+  "Venlafaxine|NET": {
+   "median": 1000,
+   "min": 210,
+   "max": 2690,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": 0.02,
+   "flagged": false
+  },
+  "Trazodone|5-HT2A": {
+   "median": 5.6,
+   "min": 5.6,
+   "max": 5.6,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.81,
+   "flagged": true
+  },
+  "Trazodone|SERT": {
+   "median": 102,
+   "min": 102,
+   "max": 102,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.2,
+   "flagged": false
+  },
+  "Trazodone|H1": {
+   "median": 42,
+   "min": 42,
+   "max": 42,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.72,
+   "flagged": true
+  },
+  "Trazodone|5-HT2C": {
+   "median": 47,
+   "min": 47,
+   "max": 47,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.68,
+   "flagged": false
+  },
+  "Bupropion|DAT": {
+   "median": 631,
+   "min": 173,
+   "max": 871,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": 0.65,
+   "flagged": false
+  },
+  "Bupropion|NET": {
+   "median": 5310,
+   "min": 3640,
+   "max": 6970,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.03,
+   "flagged": false
+  },
+  "Amitriptyline|H1": {
+   "median": 0.838,
+   "min": 0.555,
+   "max": 1.12,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0.12,
+   "flagged": false
+  },
+  "Amitriptyline|SERT": {
+   "median": 7.3,
+   "min": 0.882,
+   "max": 141,
+   "n": 6,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.23,
+   "flagged": false
+  },
+  "Amitriptyline|M1": {
+   "median": 2.72,
+   "min": 2.72,
+   "max": 2.72,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.82,
+   "flagged": true
+  },
+  "Amitriptyline|5-HT2A": {
+   "median": 4.37,
+   "min": 4.37,
+   "max": 4.37,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.76,
+   "flagged": true
+  },
+  "Amitriptyline|NET": {
+   "median": 178,
+   "min": 22,
+   "max": 333,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.71,
+   "flagged": true
+  },
+  "Nortriptyline|NET": {
+   "median": 4.74,
+   "min": 3.18,
+   "max": 6.3,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.03,
+   "flagged": false
+  },
+  "Nortriptyline|5-HT2A": {
+   "median": 15,
+   "min": 15,
+   "max": 15,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": -0.48,
+   "flagged": false
+  },
+  "Nortriptyline|H1": {
+   "median": 5.86,
+   "min": 5.86,
+   "max": 5.86,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.23,
+   "flagged": false
+  },
+  "Nortriptyline|SERT": {
+   "median": 6.98,
+   "min": 6.98,
+   "max": 6.98,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.41,
+   "flagged": false
+  },
+  "Nortriptyline|M1": {
+   "median": 20,
+   "min": 20,
+   "max": 20,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.27,
+   "flagged": false
+  },
+  "Clomipramine|SERT": {
+   "median": 0.164,
+   "min": 0.047,
+   "max": 0.28,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0.23,
+   "flagged": false
+  },
+  "Clomipramine|H1": {
+   "median": 9.83,
+   "min": 9.83,
+   "max": 9.83,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": 0.5,
+   "flagged": false
+  },
+  "Clomipramine|NET": {
+   "median": 70,
+   "min": 70,
+   "max": 70,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": true,
+   "delta": -0.27,
+   "flagged": false
+  },
+  "Imipramine|SERT": {
+   "median": 2.85,
+   "min": 0.52,
+   "max": 1300,
+   "n": 16,
+   "docs": 14,
+   "panelOnly": false,
+   "delta": -0.31,
+   "flagged": false
+  },
+  "Imipramine|H1": {
+   "median": 10,
+   "min": 10,
+   "max": 10,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.04,
+   "flagged": false
+  },
+  "Imipramine|NET": {
+   "median": 16,
+   "min": 16,
+   "max": 16,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.36,
+   "flagged": false
+  },
+  "Imipramine|5-HT2A": {
+   "median": 127,
+   "min": 94,
+   "max": 160,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.2,
+   "flagged": false
+  },
+  "Mianserin|H1": {
+   "median": 0.938,
+   "min": 0.175,
+   "max": 1.7,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.49,
+   "flagged": false
+  },
+  "Mianserin|5-HT2A": {
+   "median": 2.8,
+   "min": 0.504,
+   "max": 27,
+   "n": 13,
+   "docs": 10,
+   "panelOnly": false,
+   "delta": -0.24,
+   "flagged": false
+  },
+  "Mianserin|5-HT2C": {
+   "median": 4.1,
+   "min": 0.606,
+   "max": 10,
+   "n": 8,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.14,
+   "flagged": false
+  },
+  "Mianserin|alpha2A": {
+   "median": 10.4,
+   "min": 4.8,
+   "max": 16,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": 0.83,
+   "flagged": true
+  },
+  "Methylphenidate|DAT": {
+   "median": 72,
+   "min": 34,
+   "max": 110,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.33,
+   "flagged": false
+  },
+  "Methylphenidate|NET": {
+   "median": 500,
+   "min": 340,
+   "max": 660,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.17,
+   "flagged": false
+  },
+  "Clonidine|alpha2A": {
+   "median": 25.7,
+   "min": 3.8,
+   "max": 853,
+   "n": 9,
+   "docs": 8,
+   "panelOnly": false,
+   "delta": -0.93,
+   "flagged": true
+  },
+  "Clonidine|alpha2C": {
+   "median": 30,
+   "min": 9.33,
+   "max": 160,
+   "n": 5,
+   "docs": 5,
+   "panelOnly": false,
+   "delta": -0.57,
+   "flagged": false
+  },
+  "Clonidine|alpha2B": {
+   "median": 12.3,
+   "min": 6.17,
+   "max": 38,
+   "n": 5,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": -0.05,
+   "flagged": false
+  },
+  "Clonidine|alpha1": {
+   "median": 871,
+   "min": 513,
+   "max": 977,
+   "n": 3,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.44,
+   "flagged": false
+  },
+  "Prazosin|alpha1": {
+   "median": 0.58,
+   "min": 0.04,
+   "max": 1.86,
+   "n": 21,
+   "docs": 19,
+   "panelOnly": false,
+   "delta": 0.01,
+   "flagged": false
+  },
+  "Propranolol|beta1": {
+   "median": 1.88,
+   "min": 1.4,
+   "max": 11.8,
+   "n": 4,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": -0.02,
+   "flagged": false
+  },
+  "Propranolol|beta2": {
+   "median": 0.767,
+   "min": 0.32,
+   "max": 3.69,
+   "n": 5,
+   "docs": 4,
+   "panelOnly": false,
+   "delta": 0.02,
+   "flagged": false
+  },
+  "Hydroxyzine|H1": {
+   "median": 2,
+   "min": 2,
+   "max": 2,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0,
+   "flagged": false
+  },
+  "Hydroxyzine|5-HT2A": {
+   "median": 50,
+   "min": 50,
+   "max": 50,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": 0.85,
+   "flagged": true
+  },
+  "Buspirone|5-HT1A": {
+   "median": 20,
+   "min": 3.1,
+   "max": 50,
+   "n": 33,
+   "docs": 30,
+   "panelOnly": false,
+   "delta": -0.55,
+   "flagged": false
+  },
+  "Buspirone|D3": {
+   "median": 338,
+   "min": 15,
+   "max": 660,
+   "n": 2,
+   "docs": 2,
+   "panelOnly": false,
+   "delta": -0.54,
+   "flagged": false
+  },
+  "Buspirone|D2": {
+   "median": 174,
+   "min": 13,
+   "max": 1000,
+   "n": 8,
+   "docs": 8,
+   "panelOnly": false,
+   "delta": 0.14,
+   "flagged": false
+  },
+  "Diazepam|GABAA-BZ": {
+   "median": 16,
+   "min": 16,
+   "max": 16,
+   "n": 1,
+   "docs": 1,
+   "panelOnly": false,
+   "delta": -0.03,
+   "flagged": false
+  },
+  "Melatonin|MT1": {
+   "median": 0.263,
+   "min": 0.08,
+   "max": 0.88,
+   "n": 66,
+   "docs": 61,
+   "panelOnly": false,
+   "delta": -0.52,
+   "flagged": false
+  },
+  "Melatonin|MT2": {
+   "median": 0.31,
+   "min": 0.12,
+   "max": 0.955,
+   "n": 60,
+   "docs": 55,
+   "panelOnly": false,
+   "delta": 0.09,
+   "flagged": false
+  }
+ }
+}

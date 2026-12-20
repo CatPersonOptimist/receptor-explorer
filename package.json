@@ -9,7 +9,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "check": "node scripts/validate-data.mjs",
-    "reconcile": "node scripts/reconcile-chembl.mjs"
+    "reconcile": "node scripts/reconcile-chembl.mjs",
+    "og": "node scripts/make-og.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
